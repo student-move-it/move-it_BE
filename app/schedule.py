@@ -6,9 +6,10 @@ from zoneinfo import ZoneInfo
 SEOUL = ZoneInfo("Asia/Seoul")
 
 
-# 현재 시각을 한국 시간으로 반환합니다.
+# 테스트용으로 오늘 날짜의 한국 시간 14:00(5교시)을 반환합니다.
 def now_seoul():
-    return datetime.now(SEOUL)
+    # return datetime.now(SEOUL)  # 테스트 후 이 줄로 복원합니다.
+    return datetime.now(SEOUL).replace(hour=14, minute=0, second=0, microsecond=0)
 
 
 class Schedule:
